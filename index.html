@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Harmony — медитация, сон и гармония. Оформите подписку Premium и скачайте приложение." />
+  <title>Harmony — Подписка Premium</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <div class="header-inner container">
+        <a href="#" class="logo">
+          <span class="logo-fallback" aria-hidden="true">H</span>
+          <img src="/harmonyicon.png" alt="Harmony" class="logo-img" width="40" height="40" />
+          <span class="logo-text">Harmony</span>
+        </a>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Меню" aria-expanded="false"><span></span></button>
+        <nav class="nav" id="nav">
+          <a href="#subscription">Подписка</a>
+          <a href="#how-to-buy">Покупка</a>
+          <a href="#download">Скачать</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="hero-content container">
+          <h1 class="hero-title">Почувствуй полную гармонию</h1>
+          <p class="hero-subtitle">Медитации, сон, концентрация и забота о себе в одном приложении</p>
+          <div class="hero-badge">
+            <span class="hero-badge-h">H</span>
+            <span>PREMIUM</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="subscription" class="section subscription-section">
+        <div class="container">
+          <div class="subscription-block">
+            <h2 class="section-title subscription-title">Почувствуй полную гармонию</h2>
+            <p class="subscription-lead">подпишись всего от 199₽ за мес.</p>
+
+            <div class="plans">
+              <article class="plan-card" data-plan="month">
+                <div class="plan-inner">
+                  <div class="plan-top">
+                    <div>
+                      <h3 class="plan-name">МЕСЯЦ</h3>
+                      <p class="plan-price">265 ₽ / мес</p>
+                    </div>
+                    <span class="plan-tag plan-tag-try">ПОПРОБУЙТЕ</span>
+                  </div>
+                  <button type="button" class="btn-plan" data-plan="month">Купить</button>
+                </div>
+              </article>
+
+              <article class="plan-card plan-featured" data-plan="year">
+                <span class="plan-badge">ВЫГОДА 20%</span>
+                <div class="plan-inner">
+                  <div class="plan-top">
+                    <div>
+                      <h3 class="plan-name">ГОД</h3>
+                      <p class="plan-price">199 ₽ / мес</p>
+                      <p class="plan-price-year">2390 ₽ / год</p>
+                    </div>
+                  </div>
+                  <button type="button" class="btn-plan" data-plan="year">Купить</button>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div id="purchase-form" class="purchase-form hidden">
+            <div class="purchase-form-box">
+              <button type="button" class="purchase-form-close" id="btn-close-form" aria-label="Закрыть"></button>
+              <h3 class="form-title">Оформление покупки</h3>
+              <div id="selected-plan-summary" class="selected-plan-summary hidden">
+                <div class="selected-plan-info">
+                  <span id="selected-plan-name" class="selected-plan-name"></span>
+                  <span id="selected-plan-price" class="selected-plan-price"></span>
+                </div>
+                <button type="button" class="selected-plan-change" id="btn-change-plan">Изменить тариф</button>
+              </div>
+              <p class="form-desc">Введите email вашего аккаунта в приложении Harmony — подписка будет привязана к нему после оплаты.</p>
+              <form id="form" class="form">
+                <input type="hidden" name="planId" id="form-planId" value="" />
+                <label class="label" for="email">Email из приложения</label>
+                <input type="email" id="email" name="email" class="input" placeholder="example@mail.ru" required />
+                <div class="form-actions">
+                  <button type="button" class="btn btn-ghost" id="btn-cancel">Отмена</button>
+                  <button type="submit" class="btn btn-primary" id="btn-submit">Перейти к оплате</button>
+                </div>
+              </form>
+              <p id="form-error" class="form-error hidden"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="how-to-buy" class="section info-section">
+        <div class="container">
+          <h2 class="section-title">Покупка подписки</h2>
+          <p class="section-desc">Три простых шага до Premium.</p>
+          <div class="info-cards">
+            <div class="info-card">
+              <span class="info-num">1</span>
+              <h4>Выберите тариф</h4>
+              <p>Месяц или год — оплата один раз на выбранный срок.</p>
+            </div>
+            <div class="info-card">
+              <span class="info-num">2</span>
+              <h4>Введите email</h4>
+              <p>Тот же email, что и в приложении Harmony. Подписка активируется на этом аккаунте.</p>
+            </div>
+            <div class="info-card">
+              <span class="info-num">3</span>
+              <h4>Оплатите безопасно</h4>
+              <p>Переход на платёжную систему ЮKassa. После успешной оплаты Premium появится в приложении.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="download" class="section download-section">
+        <div class="container">
+          <h2 class="section-title">Скачать Harmony</h2>
+          <p class="section-desc">Установите приложение и начните путь к гармонии.</p>
+          <div class="download-buttons">
+            <a href="https://play.google.com/store/apps/details?id=com.harmony.app" class="store-btn" target="_blank" rel="noopener" aria-label="Скачать в Google Play">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play" width="180" height="52" />
+              <span class="store-label">Android</span>
+            </a>
+            <a href="https://apps.apple.com/app/harmony/id1234567890" class="store-btn" target="_blank" rel="noopener" aria-label="Скачать в App Store">
+              <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/ru-ru?size=250x83" alt="App Store" width="180" height="52" />
+              <span class="store-label">iPhone / iPad</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="logo-fallback logo-fallback-footer" aria-hidden="true">H</span>
+          <img src="/harmonyicon.png" alt="" class="logo-img logo-img-footer" width="28" height="28" aria-hidden="true" />
+          <span class="logo-text">Harmony</span>
+        </div>
+        <p class="footer-copy">Подписка Premium. Оплата через ЮKassa.</p>
+        <p class="footer-links">
+          <a href="#">Политика конфиденциальности</a>
+          <a href="#">Поддержка</a>
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
