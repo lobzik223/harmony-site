@@ -15,18 +15,43 @@ const selectedPlanSummary = document.getElementById('selected-plan-summary');
 const selectedPlanName = document.getElementById('selected-plan-name');
 const selectedPlanPrice = document.getElementById('selected-plan-price');
 
+// Product ID совпадают с приложением (Google Play / App Store) и бэкендом
 const plans = {
-  month: {
-    id: 'month',
-    name: 'МЕСЯЦ',
-    price: '265 ₽ / мес',
+  harmony_premium_month: {
+    id: 'harmony_premium_month',
+    name: 'Premium — МЕСЯЦ',
+    price: '299₽ / мес',
     priceExtra: null,
   },
-  year: {
-    id: 'year',
-    name: 'ГОД',
-    price: '199 ₽ / мес',
-    priceExtra: '2390 ₽ / год',
+  harmony_premium_year: {
+    id: 'harmony_premium_year',
+    name: 'Premium — ГОД',
+    price: '199₽ / мес',
+    priceExtra: '2388₽ / год',
+  },
+  harmony_pro_month: {
+    id: 'harmony_pro_month',
+    name: 'Pro — МЕСЯЦ',
+    price: '2599₽ / мес',
+    priceExtra: null,
+  },
+  harmony_pro_3months: {
+    id: 'harmony_pro_3months',
+    name: 'Pro — 3 МЕС',
+    price: '5997₽ / 3 мес',
+    priceExtra: null,
+  },
+  harmony_pro_6months: {
+    id: 'harmony_pro_6months',
+    name: 'Pro — 6 МЕС',
+    price: '8994₽ / 6 мес',
+    priceExtra: null,
+  },
+  harmony_pro_year: {
+    id: 'harmony_pro_year',
+    name: 'Pro — 12 МЕС',
+    price: '12475₽ / 12 мес',
+    priceExtra: null,
   },
 };
 
@@ -69,7 +94,7 @@ function setError(message) {
   formError.classList.remove('hidden');
 }
 
-// Клик по кнопке «Купить» на карточке тарифа
+// Клик по кнопке «Купить» на карточке тарифа (Premium и Pro)
 document.querySelectorAll('.btn-plan').forEach((btn) => {
   btn.addEventListener('click', () => {
     const plan = btn.getAttribute('data-plan');

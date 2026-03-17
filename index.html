@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Harmony — медитация, сон и гармония. Оформите подписку Premium и скачайте приложение." />
-  <title>Harmony — Подписка Premium</title>
+  <meta name="description" content="Harmony — медитация, сон и курсы. Подписки Premium и Pro как в приложении. Скачайте приложение." />
+  <title>Harmony — Подписки Premium и Pro</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -21,7 +21,7 @@
         </a>
         <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Меню" aria-expanded="false"><span></span></button>
         <nav class="nav" id="nav">
-          <a href="#subscription">Подписка</a>
+          <a href="#subscription">Подписки</a>
           <a href="#how-to-buy">Покупка</a>
           <a href="#download">Скачать</a>
         </nav>
@@ -43,35 +43,95 @@
 
       <section id="subscription" class="section subscription-section">
         <div class="container">
+          <!-- Premium — как в приложении: медитации, сон -->
           <div class="subscription-block">
-            <h2 class="section-title subscription-title">Почувствуй полную гармонию</h2>
-            <p class="subscription-lead">подпишись всего от 199₽ за мес.</p>
+            <h2 class="section-title subscription-title">Почувствуй полную гармонию с Premium</h2>
+            <p class="subscription-lead">подписка от 199₽ за мес. — медитации, сон, контент приложения.</p>
 
             <div class="plans">
-              <article class="plan-card" data-plan="month">
+              <article class="plan-card" data-plan="harmony_premium_month">
                 <div class="plan-inner">
                   <div class="plan-top">
                     <div>
                       <h3 class="plan-name">МЕСЯЦ</h3>
-                      <p class="plan-price">265 ₽ / мес</p>
+                      <p class="plan-price">299₽ / мес</p>
                     </div>
                     <span class="plan-tag plan-tag-try">ПОПРОБУЙТЕ</span>
                   </div>
-                  <button type="button" class="btn-plan" data-plan="month">Купить</button>
+                  <button type="button" class="btn-plan" data-plan="harmony_premium_month">Купить</button>
                 </div>
               </article>
 
-              <article class="plan-card plan-featured" data-plan="year">
-                <span class="plan-badge">ВЫГОДА 20%</span>
+              <article class="plan-card plan-featured" data-plan="harmony_premium_year">
+                <span class="plan-badge">ВЫГОДА 33%</span>
                 <div class="plan-inner">
                   <div class="plan-top">
                     <div>
                       <h3 class="plan-name">ГОД</h3>
-                      <p class="plan-price">199 ₽ / мес</p>
-                      <p class="plan-price-year">2390 ₽ / год</p>
+                      <p class="plan-price">199₽ / мес</p>
+                      <p class="plan-price-year">2388₽ / год</p>
+                      <p class="plan-price-sub">со скидкой 33%</p>
                     </div>
                   </div>
-                  <button type="button" class="btn-plan" data-plan="year">Купить</button>
+                  <button type="button" class="btn-plan" data-plan="harmony_premium_year">Купить</button>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Pro — курсы, как в приложении -->
+          <div class="subscription-block subscription-block-pro">
+            <div class="subscription-block-pro-header">
+              <h2 class="section-title subscription-title">Курсы — подписка Pro</h2>
+              <p class="subscription-lead">полный доступ к курсам от 2599₽/мес.</p>
+            </div>
+            <div class="plans plans-pro">
+              <article class="plan-card plan-card-pro" data-plan="harmony_pro_month">
+                <div class="plan-inner">
+                  <div class="plan-top">
+                    <div>
+                      <h3 class="plan-name">МЕСЯЦ</h3>
+                      <p class="plan-price">2599₽ / мес</p>
+                    </div>
+                    <span class="plan-tag plan-tag-try">ПОПРОБУЙТЕ</span>
+                  </div>
+                  <button type="button" class="btn-plan btn-plan-pro" data-plan="harmony_pro_month">Купить</button>
+                </div>
+              </article>
+              <article class="plan-card plan-card-pro" data-plan="harmony_pro_3months">
+                <span class="plan-badge">ВЫГОДА 23%</span>
+                <div class="plan-inner">
+                  <div class="plan-top">
+                    <div>
+                      <h3 class="plan-name">3 МЕС</h3>
+                      <p class="plan-price">5997₽ / 3 мес</p>
+                    </div>
+                  </div>
+                  <button type="button" class="btn-plan btn-plan-pro" data-plan="harmony_pro_3months">Купить</button>
+                </div>
+              </article>
+              <article class="plan-card plan-card-pro" data-plan="harmony_pro_6months">
+                <span class="plan-badge">ВЫГОДА 42%</span>
+                <div class="plan-inner">
+                  <div class="plan-top">
+                    <div>
+                      <h3 class="plan-name">6 МЕС</h3>
+                      <p class="plan-price">8994₽ / 6 мес</p>
+                    </div>
+                  </div>
+                  <button type="button" class="btn-plan btn-plan-pro" data-plan="harmony_pro_6months">Купить</button>
+                </div>
+              </article>
+              <article class="plan-card plan-card-pro plan-featured" data-plan="harmony_pro_year">
+                <span class="plan-badge">ВЫГОДА 60%</span>
+                <div class="plan-inner">
+                  <div class="plan-top">
+                    <div>
+                      <h3 class="plan-name">12 МЕС</h3>
+                      <p class="plan-price">12475₽ / 12 мес</p>
+                    </div>
+                  </div>
+                  <button type="button" class="btn-plan btn-plan-pro" data-plan="harmony_pro_year">Купить</button>
                 </div>
               </article>
             </div>
@@ -153,7 +213,7 @@
           <img src="/harmonyicon.png" alt="" class="logo-img logo-img-footer" width="28" height="28" aria-hidden="true" />
           <span class="logo-text">Harmony</span>
         </div>
-        <p class="footer-copy">Подписка Premium. Оплата через ЮKassa.</p>
+        <p class="footer-copy">Подписки Premium и Pro — как в приложении. Оплата через ЮKassa.</p>
         <p class="footer-links">
           <a href="#">Политика конфиденциальности</a>
           <a href="#">Поддержка</a>

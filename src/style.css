@@ -427,6 +427,51 @@ body {
   transform: scale(0.99);
 }
 
+.plan-price-sub {
+  margin: 2px 0 0;
+  font-size: 0.8rem;
+  opacity: 0.85;
+}
+
+/* Pro — блок курсов, как в приложении */
+.subscription-block-pro {
+  margin-top: 48px;
+}
+
+.subscription-block-pro-header {
+  margin-bottom: 24px;
+}
+
+.subscription-block-pro .subscription-title {
+  margin-bottom: 4px;
+}
+
+.plans-pro {
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.plan-card-pro {
+  background: linear-gradient(135deg, #1a53ea 0%, #2cc4e7 100%);
+  box-shadow: 0 4px 20px rgba(26, 83, 234, 0.25);
+}
+
+.plan-card-pro:hover {
+  box-shadow: 0 8px 28px rgba(26, 83, 234, 0.35);
+}
+
+.plan-card-pro.plan-featured {
+  border-color: rgba(255, 215, 0, 0.5);
+}
+
+.btn-plan-pro {
+  color: #1a53ea;
+}
+
+.btn-plan-pro:hover {
+  background: rgba(255, 255, 255, 0.95);
+}
+
 /* Purchase form */
 .purchase-form {
   margin-top: 32px;
